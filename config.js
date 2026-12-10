@@ -1,1 +1,1 @@
-window.QAZAQMAP_API = "https://amongst-always-oaks-william.trycloudflare.com";
+window.QAZAQMAP_API = "https://gap-controversial-robust-looks.trycloudflare.com";
